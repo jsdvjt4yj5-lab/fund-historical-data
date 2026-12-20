@@ -1,5 +1,5 @@
 {
-  "last_scraped": "2026-12-18T01:31:25+00:00",
+  "last_scraped": "2026-12-20T00:51:16+00:00",
   "source": "hsbc_ilp_center",
   "note": "Scraped fund-by-fund from HSBC Life Singapore's ILP Fund Center (fundprices.insurance.hsbc.com.sg) by exact fund id. The 'Annualised returns' block exposes 1yr/3yr/5yr/10yr only, so 3mo/6mo are always null.",
   "periods": [
@@ -23,17 +23,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.56,
-        "3yr": 4.49,
-        "5yr": -0.05,
-        "10yr": 1.51
+        "1yr": -2.47,
+        "3yr": 4.51,
+        "5yr": -0.01,
+        "10yr": 1.52
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 21.71,
+        "nav": 21.72,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0592506637",
         "asset_class": "Fixed Income",
@@ -51,17 +51,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.17,
-        "3yr": 2.42,
-        "5yr": 0.68,
-        "10yr": 1.95
+        "1yr": -2.83,
+        "3yr": 2.58,
+        "5yr": 0.78,
+        "10yr": 2.0
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 23.25,
+        "nav": 23.35,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "4 - Adventurous",
         "isin": "LU0592507445",
         "asset_class": "Fixed Income",
@@ -79,17 +79,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.53,
-        "3yr": 9.11,
-        "5yr": 6.17,
-        "10yr": 8.84
+        "1yr": 3.71,
+        "3yr": 10.04,
+        "5yr": 7.1,
+        "10yr": 9.19
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 51.67,
+        "nav": 53.33,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0861579265",
         "asset_class": "Equity",
@@ -107,17 +107,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -7.03,
-        "3yr": 1.53,
-        "5yr": -1.39,
-        "10yr": 9.34
+        "1yr": -2.51,
+        "3yr": 2.77,
+        "5yr": -0.47,
+        "10yr": 9.77
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 54.85,
+        "nav": 57.03,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0592508096",
         "asset_class": "Equity",
@@ -135,17 +135,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.56,
-        "3yr": 8.33,
-        "5yr": 0.43,
+        "1yr": 4.05,
+        "3yr": 9.63,
+        "5yr": 1.23,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 24.9675,
+        "nav": 25.9743,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU1720051017",
         "asset_class": "Equity",
@@ -163,17 +163,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.15,
-        "3yr": 4.68,
-        "5yr": 1.47,
-        "10yr": 5.83
+        "1yr": -1.34,
+        "3yr": 4.84,
+        "5yr": 1.61,
+        "10yr": 5.9
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 6.9101,
+        "nav": 6.9587,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0943347566",
         "asset_class": "Allocation",
@@ -194,16 +194,16 @@
         "3mo": null,
         "6mo": null,
         "1yr": 3.55,
-        "3yr": 4.33,
+        "3yr": 4.31,
         "5yr": 3.92,
         "10yr": 2.64
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 132.53,
+        "nav": 132.55,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "1 - Very Cautious",
         "isin": "LU0568621618",
         "share_class_type": "Accumulating",
@@ -220,17 +220,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.82,
-        "3yr": 0.32,
-        "5yr": -2.39,
-        "10yr": 0.37
+        "1yr": -4.33,
+        "3yr": 0.27,
+        "5yr": -2.48,
+        "10yr": 0.33
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 56.37,
+        "nav": 56.18,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "2 - Cautious",
         "isin": "LU1883849512",
         "asset_class": "Fixed Income",
@@ -248,17 +248,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.25,
-        "3yr": 2.64,
-        "5yr": -0.69,
-        "10yr": 1.49
+        "1yr": -1.76,
+        "3yr": 2.6,
+        "5yr": -0.78,
+        "10yr": 1.46
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 110.02,
+        "nav": 109.67,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "2 - Cautious",
         "isin": "LU1883849603",
         "asset_class": "Fixed Income",
@@ -276,17 +276,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.86,
-        "3yr": 9.09,
-        "5yr": 6.24,
-        "10yr": 12.31
+        "1yr": 2.93,
+        "3yr": 10.4,
+        "5yr": 7.38,
+        "10yr": 12.8
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 674.34,
+        "nav": 704.22,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU1883854355",
         "asset_class": "Equity",
@@ -304,17 +304,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.44,
-        "3yr": 4.7,
-        "5yr": 2.06,
-        "10yr": 2.79
+        "1yr": 1.75,
+        "3yr": 4.67,
+        "5yr": 2.0,
+        "10yr": 2.78
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.8446,
+        "nav": 1.8428,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999003412",
         "asset_class": "Fixed Income",
@@ -332,17 +332,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.54,
-        "3yr": 2.41,
-        "5yr": 1.78,
-        "10yr": 1.86
+        "1yr": -0.57,
+        "3yr": 2.39,
+        "5yr": 1.77,
+        "10yr": 1.85
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.1761,
+        "nav": 2.1747,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999001382",
         "asset_class": "Fixed Income",
@@ -360,17 +360,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.85,
-        "3yr": 6.15,
-        "5yr": 4.57,
-        "10yr": 4.63
+        "1yr": 6.17,
+        "3yr": 7.14,
+        "5yr": 5.27,
+        "10yr": 4.95
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 19.52,
+        "nav": 20.12,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0889566641",
         "asset_class": "Equity",
@@ -388,17 +388,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.53,
-        "3yr": 18.76,
-        "5yr": 11.24,
-        "10yr": 8.0
+        "1yr": 1.38,
+        "3yr": 18.29,
+        "5yr": 11.07,
+        "10yr": 7.87
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.056,
+        "nav": 2.032,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999000343",
         "asset_class": "Equity",
@@ -418,17 +418,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.25,
-        "3yr": 4.06,
-        "5yr": 1.58,
+        "1yr": 2.49,
+        "3yr": 4.05,
+        "5yr": 1.54,
         "10yr": 2.1
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.4529,
+        "nav": 1.4527,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999006530",
         "asset_class": "Fixed Income",
@@ -446,17 +446,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.46,
-        "3yr": 9.28,
-        "5yr": 3.96,
-        "10yr": 6.59
+        "1yr": 2.64,
+        "3yr": 9.77,
+        "5yr": 4.43,
+        "10yr": 6.74
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.568,
+        "nav": 2.603,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999007520",
         "asset_class": "Allocation",
@@ -474,17 +474,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.23,
-        "3yr": 6.98,
-        "5yr": 2.38,
-        "10yr": 4.92
+        "1yr": 2.11,
+        "3yr": 7.36,
+        "5yr": 2.71,
+        "10yr": 5.03
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.058,
+        "nav": 2.08,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999007512",
         "asset_class": "Allocation",
@@ -502,17 +502,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.88,
-        "3yr": 4.74,
-        "5yr": 0.81,
-        "10yr": 3.16
+        "1yr": 1.38,
+        "3yr": 4.95,
+        "5yr": 0.99,
+        "10yr": 3.22
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.612,
+        "nav": 1.622,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999007769",
         "asset_class": "Allocation",
@@ -530,17 +530,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 57.34,
-        "3yr": 32.32,
-        "5yr": 15.21,
-        "10yr": 16.62
+        "1yr": 59.4,
+        "3yr": 32.8,
+        "5yr": 15.36,
+        "10yr": 16.69
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 79.9579,
+        "nav": 80.4711,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0270814014",
         "asset_class": "Equity",
@@ -558,17 +558,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 10.16,
-        "3yr": 10.14,
-        "5yr": 2.76,
-        "10yr": 3.49
+        "1yr": 10.26,
+        "3yr": 10.34,
+        "5yr": 2.91,
+        "10yr": 3.55
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 0.91,
+        "nav": 0.915,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999009757",
         "asset_class": "Allocation",
@@ -588,17 +588,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.26,
-        "3yr": 12.6,
-        "5yr": 7.18,
-        "10yr": 10.78
+        "1yr": 0.66,
+        "3yr": 13.0,
+        "5yr": 7.47,
+        "10yr": 10.93
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 447.9632,
+        "nav": 454.064,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0225283273",
         "asset_class": "Equity",
@@ -616,17 +616,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 11.17,
-        "3yr": 14.62,
-        "5yr": 7.62,
-        "10yr": 7.41
+        "1yr": 12.19,
+        "3yr": 14.91,
+        "5yr": 7.78,
+        "10yr": 7.49
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 81.0732,
+        "nav": 81.6715,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0955648018",
         "asset_class": "Equity",
@@ -646,17 +646,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 7.88,
-        "3yr": 11.61,
-        "5yr": 5.32,
-        "10yr": 5.78
+        "1yr": 8.89,
+        "3yr": 11.9,
+        "5yr": 5.47,
+        "10yr": 5.86
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 72.8252,
+        "nav": 73.3577,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU1130305938",
         "asset_class": "Equity",
@@ -676,17 +676,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.49,
-        "3yr": 14.88,
-        "5yr": 4.48,
-        "10yr": 7.63
+        "1yr": 10.45,
+        "3yr": 15.55,
+        "5yr": 5.22,
+        "10yr": 7.81
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.777,
+        "nav": 1.808,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "5 - Speculative",
         "isin": "SG9999006852",
         "asset_class": "Equity",
@@ -704,17 +704,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 8.58,
-        "3yr": 12.9,
-        "5yr": 2.12,
-        "10yr": 7.32
+        "1yr": 9.36,
+        "3yr": 13.43,
+        "5yr": 2.59,
+        "10yr": 7.48
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.794,
+        "nav": 3.848,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999000327",
         "asset_class": "Equity",
@@ -734,17 +734,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.9,
-        "3yr": 2.88,
-        "5yr": 0.6,
+        "1yr": -2.1,
+        "3yr": 2.81,
+        "5yr": 0.57,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 81.96,
+        "nav": 81.79,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "5 - Speculative",
         "isin": "LU2066015582",
         "asset_class": "Fixed Income",
@@ -792,17 +792,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.96,
-        "3yr": 0.55,
-        "5yr": 0.52,
-        "10yr": 8.86
+        "1yr": -3.34,
+        "3yr": 1.02,
+        "5yr": 0.7,
+        "10yr": 8.95
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 524.62,
+        "nav": 529.23,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "4 - Adventurous",
         "isin": "LU0663513272",
         "asset_class": "Equity",
@@ -820,17 +820,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.79,
-        "3yr": 1.79,
-        "5yr": -1.77,
+        "1yr": -2.18,
+        "3yr": 1.72,
+        "5yr": -1.81,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 79.378,
+        "nav": 79.118,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "2 - Cautious",
         "isin": "IE00BM8DBS97",
         "asset_class": "Fixed Income",
@@ -850,17 +850,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.64,
-        "3yr": 1.92,
-        "5yr": 0.08,
-        "10yr": 1.96
+        "1yr": -3.97,
+        "3yr": 1.87,
+        "5yr": 0.05,
+        "10yr": 1.94
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.75,
+        "nav": 13.72,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "IE00BRJFZM13",
         "asset_class": "Fixed Income",
@@ -880,17 +880,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.87,
-        "3yr": 7.86,
-        "5yr": 2.27,
+        "1yr": 1.09,
+        "3yr": 8.63,
+        "5yr": 2.98,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 206.79,
+        "nav": 211.25,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "LU1623119135",
         "asset_class": "Equity",
@@ -908,17 +908,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.07,
-        "3yr": 7.73,
-        "5yr": 3.72,
-        "10yr": 4.71
+        "1yr": 4.61,
+        "3yr": 7.95,
+        "5yr": 3.84,
+        "10yr": 4.77
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 122.96,
+        "nav": 123.65,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0815074496",
         "asset_class": "Allocation",
@@ -938,17 +938,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.33,
-        "3yr": 5.26,
-        "5yr": 1.86,
-        "10yr": 3.52
+        "1yr": 1.94,
+        "3yr": 5.49,
+        "5yr": 1.98,
+        "10yr": 3.58
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.44,
+        "nav": 13.52,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0912757837",
         "asset_class": "Allocation",
@@ -968,17 +968,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.47,
-        "3yr": 0.96,
-        "5yr": 1.94,
-        "10yr": 4.64
+        "1yr": -1.58,
+        "3yr": 1.23,
+        "5yr": 2.02,
+        "10yr": 4.68
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 42.13,
+        "nav": 42.3,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0210527015",
         "asset_class": "Equity",
@@ -996,17 +996,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -7.05,
-        "3yr": 11.12,
-        "5yr": -2.85,
-        "10yr": 7.47
+        "1yr": -7.88,
+        "3yr": 11.02,
+        "5yr": -3.08,
+        "10yr": 7.35
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 52.07,
+        "nav": 51.46,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0210526801",
         "asset_class": "Equity",
@@ -1024,17 +1024,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.67,
-        "3yr": 8.35,
+        "1yr": 1.22,
+        "3yr": 9.11,
         "5yr": null,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 114.004,
+        "nav": 116.272,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU2561745709",
         "asset_class": "Allocation",
@@ -1054,17 +1054,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.03,
-        "3yr": 16.29,
-        "5yr": 9.35,
-        "10yr": 7.34
+        "1yr": -0.22,
+        "3yr": 15.86,
+        "5yr": 9.2,
+        "10yr": 7.22
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.3789,
+        "nav": 3.3422,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999003644",
         "asset_class": "Equity",
@@ -1082,17 +1082,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.22,
-        "3yr": 4.5,
-        "5yr": 1.85,
-        "10yr": 2.59
+        "1yr": 1.53,
+        "3yr": 4.46,
+        "5yr": 1.79,
+        "10yr": 2.58
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.3974,
+        "nav": 1.396,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "asset_class": "Fixed Income",
         "share_class_type": "Accumulating",
@@ -1109,17 +1109,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.15,
-        "3yr": 12.09,
-        "5yr": 6.81,
-        "10yr": 5.24
+        "1yr": 1.59,
+        "3yr": 11.84,
+        "5yr": 6.7,
+        "10yr": 5.17
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.988,
+        "nav": 1.9747,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "asset_class": "Allocation",
         "share_class_type": "Accumulating",
@@ -1136,17 +1136,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.86,
-        "3yr": 2.09,
-        "5yr": 1.44,
+        "1yr": -0.89,
+        "3yr": 2.07,
+        "5yr": 1.42,
         "10yr": 1.48
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.1605,
+        "nav": 1.1597,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "asset_class": "Fixed Income",
         "share_class_type": "Accumulating",
@@ -1163,17 +1163,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.8,
-        "3yr": 6.27,
-        "5yr": 4.64,
-        "10yr": 4.69
+        "1yr": 6.06,
+        "3yr": 7.1,
+        "5yr": 5.21,
+        "10yr": 4.94
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.6845,
+        "nav": 1.7244,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "asset_class": "Equity",
         "share_class_type": "Accumulating",
@@ -1190,17 +1190,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.33,
-        "3yr": 2.98,
-        "5yr": 0.7,
-        "10yr": 5.45
+        "1yr": 4.25,
+        "3yr": 3.12,
+        "5yr": 1.1,
+        "10yr": 5.5
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.2428,
+        "nav": 2.2517,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "5 - Speculative",
         "isin": "SG9999003685",
         "asset_class": "Equity",
@@ -1218,17 +1218,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.52,
-        "3yr": 9.12,
-        "5yr": -3.15,
-        "10yr": 4.52
+        "1yr": -1.84,
+        "3yr": 9.96,
+        "5yr": -2.37,
+        "10yr": 4.76
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.64,
+        "nav": 1.6782,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "5 - Speculative",
         "isin": "SG9999003669",
         "asset_class": "Equity",
@@ -1246,17 +1246,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.39,
-        "3yr": 5.33,
-        "5yr": 1.33,
-        "10yr": 3.66
+        "1yr": 1.89,
+        "3yr": 5.55,
+        "5yr": 1.51,
+        "10yr": 3.73
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.6787,
+        "nav": 1.6891,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999003586",
         "asset_class": "Allocation",
@@ -1274,17 +1274,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.93,
-        "3yr": 10.45,
-        "5yr": 3.77,
-        "10yr": 9.79
+        "1yr": 4.2,
+        "3yr": 11.3,
+        "5yr": 4.34,
+        "10yr": 10.04
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.1965,
+        "nav": 2.2476,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "asset_class": "Equity",
         "share_class_type": "Accumulating",
@@ -1301,17 +1301,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.03,
-        "3yr": 10.91,
-        "5yr": 5.41,
-        "10yr": 9.52
+        "1yr": -0.32,
+        "3yr": 11.67,
+        "5yr": 6.22,
+        "10yr": 9.75
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.7315,
+        "nav": 3.8084,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999003610",
         "asset_class": "Equity",
@@ -1329,17 +1329,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.46,
-        "3yr": 9.24,
-        "5yr": 3.92,
-        "10yr": 6.55
+        "1yr": 2.63,
+        "3yr": 9.73,
+        "5yr": 4.39,
+        "10yr": 6.7
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.7589,
+        "nav": 2.7963,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999003602",
         "asset_class": "Allocation",
@@ -1357,17 +1357,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.16,
-        "3yr": 6.87,
-        "5yr": 2.28,
-        "10yr": 4.81
+        "1yr": 2.03,
+        "3yr": 7.25,
+        "5yr": 2.61,
+        "10yr": 4.92
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.0049,
+        "nav": 2.0262,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "2 - Cautious",
         "isin": "SG9999003594",
         "asset_class": "Allocation",
@@ -1385,17 +1385,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.22,
-        "3yr": 14.44,
-        "5yr": 4.25,
-        "10yr": 7.37
+        "1yr": 10.15,
+        "3yr": 15.08,
+        "5yr": 4.96,
+        "10yr": 7.55
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.3234,
+        "nav": 2.363,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "5 - Speculative",
         "asset_class": "Equity",
         "share_class_type": "Accumulating",
@@ -1412,17 +1412,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.81,
-        "3yr": 8.89,
-        "5yr": 1.66,
-        "10yr": 4.95
+        "1yr": 6.35,
+        "3yr": 9.19,
+        "5yr": 1.92,
+        "10yr": 5.04
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.2388,
+        "nav": 2.2576,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "asset_class": "Allocation",
         "share_class_type": "Accumulating",
@@ -1440,16 +1440,16 @@
         "3mo": null,
         "6mo": null,
         "1yr": -0.67,
-        "3yr": 2.11,
-        "5yr": 0.87,
-        "10yr": 1.49
+        "3yr": 2.14,
+        "5yr": 0.88,
+        "10yr": 1.5
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 11.558,
+        "nav": 11.562,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "1 - Very Cautious",
         "isin": "LU1272399756",
         "asset_class": "Fixed Income",
@@ -1467,17 +1467,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.9,
-        "3yr": 14.32,
-        "5yr": 8.39,
+        "1yr": 5.65,
+        "3yr": 15.06,
+        "5yr": 8.73,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 21.871,
+        "nav": 22.216,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU1674673691",
         "asset_class": "Equity",
@@ -1497,17 +1497,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.58,
-        "3yr": 14.16,
+        "1yr": 5.5,
+        "3yr": 14.7,
         "5yr": null,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.48,
+        "nav": 13.593,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU2584144385",
         "asset_class": "Equity",
@@ -1527,17 +1527,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.97,
-        "3yr": 14.64,
-        "5yr": 5.3,
-        "10yr": 7.43
+        "1yr": 11.96,
+        "3yr": 15.72,
+        "5yr": 5.87,
+        "10yr": 7.69
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 26.59,
+        "nav": 27.24,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0313355587",
         "asset_class": "Equity",
@@ -1555,17 +1555,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 10.51,
-        "3yr": 5.95,
-        "5yr": 2.32,
-        "10yr": 9.15
+        "1yr": 11.0,
+        "3yr": 6.14,
+        "5yr": 2.42,
+        "10yr": 9.2
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 63.1288,
+        "nav": 63.434,
         "nav_currency": "EUR",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0690374615",
         "asset_class": "Equity",
@@ -1583,17 +1583,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.15,
-        "3yr": 17.5,
-        "5yr": 7.17,
-        "10yr": 18.06
+        "1yr": 17.38,
+        "3yr": 19.86,
+        "5yr": 8.48,
+        "10yr": 18.83
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 65.26,
+        "nav": 69.69,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0109392836",
         "asset_class": "Equity",
@@ -1611,17 +1611,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.55,
-        "3yr": 2.79,
-        "5yr": 3.79,
-        "10yr": 6.92
+        "1yr": 2.14,
+        "3yr": 2.85,
+        "5yr": 4.2,
+        "10yr": 6.98
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 23.73,
+        "nav": 23.85,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0536402901",
         "asset_class": "Equity",
@@ -1639,17 +1639,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.54,
-        "3yr": 4.65,
-        "5yr": 2.08,
-        "10yr": 3.52
+        "1yr": 2.75,
+        "3yr": 5.12,
+        "5yr": 2.51,
+        "10yr": 3.66
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 5.92,
+        "nav": 6.0,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0320765646",
         "asset_class": "Allocation",
@@ -1669,17 +1669,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.12,
-        "3yr": 1.72,
-        "5yr": -0.1,
-        "10yr": 1.5
+        "1yr": -0.63,
+        "3yr": 1.63,
+        "5yr": -0.22,
+        "10yr": 1.47
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.62,
+        "nav": 7.6,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "2 - Cautious",
         "isin": "LU0923116197",
         "asset_class": "Fixed Income",
@@ -1699,17 +1699,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.18,
-        "3yr": 13.31,
-        "5yr": 7.35,
-        "10yr": 8.07
+        "1yr": 1.1,
+        "3yr": 13.71,
+        "5yr": 7.67,
+        "10yr": 8.23
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.715,
+        "nav": 2.755,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "4 - Adventurous",
         "isin": "LU1363072403",
         "asset_class": "Equity",
@@ -1727,17 +1727,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.95,
-        "3yr": 3.24,
-        "5yr": -3.25,
+        "1yr": 0.79,
+        "3yr": 4.35,
+        "5yr": -2.53,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 70.159,
+        "nav": 72.454,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SGXZ58547654",
         "asset_class": "Equity",
@@ -1757,17 +1757,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.37,
-        "3yr": 5.88,
-        "5yr": 1.03,
+        "1yr": 1.74,
+        "3yr": 6.53,
+        "5yr": 1.49,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 138.179,
+        "nav": 140.731,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SGXZ13719315",
         "asset_class": "Allocation",
@@ -1785,17 +1785,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.63,
-        "3yr": 7.01,
-        "5yr": 2.27,
+        "1yr": 2.67,
+        "3yr": 7.31,
+        "5yr": 2.49,
         "10yr": null
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 98.87,
+        "nav": 99.711,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SGXZ71589303",
         "asset_class": "Allocation",
@@ -1815,17 +1815,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 16.66,
-        "3yr": 21.88,
-        "5yr": 9.74,
-        "10yr": 20.71
+        "1yr": 18.66,
+        "3yr": 22.3,
+        "5yr": 10.04,
+        "10yr": 20.87
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 127.43,
+        "nav": 129.17,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0056508442",
         "asset_class": "Equity",
@@ -1843,17 +1843,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -6.31,
-        "3yr": 10.32,
-        "5yr": 5.48,
-        "10yr": 9.53
+        "1yr": -7.18,
+        "3yr": 9.94,
+        "5yr": 5.42,
+        "10yr": 9.5
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.13,
+        "nav": 7.11,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0330918003",
         "asset_class": "Equity",
@@ -1871,17 +1871,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.52,
-        "3yr": 8.51,
-        "5yr": 4.43,
-        "10yr": 9.52
+        "1yr": 10.01,
+        "3yr": 8.59,
+        "5yr": 4.58,
+        "10yr": 9.6
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 81.08,
+        "nav": 81.65,
         "nav_currency": "USD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "4 - Adventurous",
         "isin": "LU0122379950",
         "asset_class": "Equity",
@@ -1899,17 +1899,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -9.17,
-        "3yr": 35.13,
-        "5yr": 16.54,
-        "10yr": 11.73
+        "1yr": -12.01,
+        "3yr": 34.27,
+        "5yr": 16.09,
+        "10yr": 11.51
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.67,
+        "nav": 13.41,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0368265764",
         "asset_class": "Equity",
@@ -1927,17 +1927,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 30.64,
-        "3yr": 11.12,
-        "5yr": 14.71,
-        "10yr": 4.72
+        "1yr": 32.74,
+        "3yr": 11.18,
+        "5yr": 15.18,
+        "10yr": 4.94
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 8.74,
+        "nav": 8.92,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0368265418",
         "asset_class": "Equity",
@@ -1955,17 +1955,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.06,
-        "3yr": 6.27,
-        "5yr": 2.05,
-        "10yr": 4.76
+        "1yr": -1.51,
+        "3yr": 6.49,
+        "5yr": 2.17,
+        "10yr": 4.83
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 19.49,
+        "nav": 19.61,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU0308772762",
         "asset_class": "Allocation",
@@ -1983,17 +1983,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.45,
-        "3yr": 2.61,
-        "5yr": 1.17,
-        "10yr": 2.58
+        "1yr": -2.2,
+        "3yr": 2.8,
+        "5yr": 1.24,
+        "10yr": 2.61
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 134.84,
+        "nav": 135.32,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "4 - Adventurous",
         "isin": "LU0982017856",
         "asset_class": "Fixed Income",
@@ -2011,17 +2011,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.89,
-        "3yr": 2.52,
-        "5yr": 1.09,
-        "10yr": 2.58
+        "1yr": -3.22,
+        "3yr": 2.48,
+        "5yr": 1.04,
+        "10yr": 2.56
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 8.71,
+        "nav": 8.69,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "IE00B91RQ825",
         "asset_class": "Fixed Income",
@@ -2041,7 +2041,7 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -4.66,
+        "1yr": -4.83,
         "3yr": 0.22,
         "5yr": -2.49,
         "10yr": null
@@ -2049,9 +2049,9 @@
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 9.115,
+        "nav": 9.114,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "2 - Cautious",
         "isin": "LU2585153823",
         "asset_class": "Fixed Income",
@@ -2071,17 +2071,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.43,
-        "3yr": 4.0,
-        "5yr": 4.2,
-        "10yr": 6.96
+        "1yr": 1.44,
+        "3yr": 4.19,
+        "5yr": 4.29,
+        "10yr": 7.01
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 410.818,
+        "nav": 412.675,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "5 - Speculative",
         "isin": "LU0066902890",
         "asset_class": "Equity",
@@ -2101,17 +2101,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.03,
-        "3yr": 14.09,
-        "5yr": 3.9,
-        "10yr": 4.8
+        "1yr": 5.07,
+        "3yr": 14.72,
+        "5yr": 4.3,
+        "10yr": 4.97
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.8385,
+        "nav": 2.8856,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999003701",
         "asset_class": "Equity",
@@ -2129,17 +2129,17 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 6.83,
-        "3yr": 21.91,
-        "5yr": 13.36,
-        "10yr": 6.66
+        "1yr": 5.35,
+        "3yr": 21.4,
+        "5yr": 13.2,
+        "10yr": 6.53
       },
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.7627,
+        "nav": 7.6664,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-16",
+        "nav_as_of": "2026-12-17",
         "risk_rating": "3 - Balanced",
         "isin": "SG9999003693",
         "asset_class": "Equity",
@@ -2157,7 +2157,7 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.07,
+        "1yr": 4.47,
         "3yr": null,
         "5yr": null,
         "10yr": null
@@ -2165,9 +2165,9 @@
       "ok": true,
       "source": "ilp_center",
       "extra": {
-        "nav": 104.94,
+        "nav": 106.07,
         "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
+        "nav_as_of": "2026-12-18",
         "risk_rating": "3 - Balanced",
         "isin": "LU3154198322",
         "asset_class": "Equity",

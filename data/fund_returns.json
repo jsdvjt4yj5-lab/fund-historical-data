@@ -1,5 +1,5 @@
 {
-  "last_scraped": "2026-12-24T02:31:43+00:00",
+  "last_scraped": "2026-12-26T02:10:55+00:00",
   "source": "hsbc_ilp_center",
   "note": "Scraped fund-by-fund from HSBC Life Singapore's ILP Fund Center (fundprices.insurance.hsbc.com.sg) by exact fund id. The 'Annualised returns' block exposes 1yr/3yr/5yr/10yr only, so 3mo/6mo are always null.",
   "periods": [
@@ -11,8 +11,8 @@
     "10yr"
   ],
   "total_targets": 76,
-  "matched_ok": 76,
-  "failed": 0,
+  "matched_ok": 0,
+  "failed": 76,
   "funds": [
     {
       "target_fund_name": "AB FCP I - Emerging Markets Debt Portfolio A2 SGD H Acc",
@@ -23,23 +23,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.51,
-        "3yr": 4.34,
-        "5yr": 0.1,
-        "10yr": 1.44
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 21.74,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0592506637",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -51,23 +43,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.75,
-        "3yr": 2.39,
-        "5yr": 0.79,
-        "10yr": 1.96
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 23.38,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "4 - Adventurous",
-        "isin": "LU0592507445",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -79,23 +63,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.34,
-        "3yr": 10.17,
-        "5yr": 6.98,
-        "10yr": 9.3
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 53.77,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0861579265",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -107,23 +83,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.74,
-        "3yr": 2.57,
-        "5yr": -0.7,
-        "10yr": 9.79
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 57.14,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0592508096",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -135,23 +103,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.74,
-        "3yr": 8.79,
-        "5yr": 0.24,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 25.6215,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU1720051017",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -163,25 +123,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.55,
-        "3yr": 4.96,
-        "5yr": 1.38,
-        "10yr": 6.01
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.0218,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0943347566",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "8.71%",
-        "ex_dividend_date": "2026-12-15"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -193,22 +143,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.57,
-        "3yr": 4.31,
-        "5yr": 3.93,
-        "10yr": 2.64
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 132.62,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "1 - Very Cautious",
-        "isin": "LU0568621618",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -220,23 +163,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -4.56,
-        "3yr": -0.02,
-        "5yr": -2.54,
-        "10yr": 0.24
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 55.92,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "LU1883849512",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -248,23 +183,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.01,
-        "3yr": 2.29,
-        "5yr": -0.84,
-        "10yr": 1.37
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 109.18,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "LU1883849603",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -276,23 +203,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.98,
-        "3yr": 10.08,
-        "5yr": 6.93,
-        "10yr": 12.74
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 702.36,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU1883854355",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -304,23 +223,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.4,
-        "3yr": 4.39,
-        "5yr": 2.0,
-        "10yr": 2.72
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.8381,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999003412",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -332,23 +243,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.51,
-        "3yr": 2.37,
-        "5yr": 1.79,
-        "10yr": 1.85
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.1759,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999001382",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -360,23 +263,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.77,
-        "3yr": 7.12,
-        "5yr": 5.23,
-        "10yr": 4.96
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 20.17,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0889566641",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -388,25 +283,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.59,
-        "3yr": 18.77,
-        "5yr": 11.66,
-        "10yr": 8.3
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.073,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999000343",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Quarterly",
-        "twelve_month_yield": "5.02%",
-        "ex_dividend_date": "2026-10-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -418,23 +303,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.24,
-        "3yr": 3.82,
-        "5yr": 1.53,
-        "10yr": 2.02
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.4493,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999006530",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -446,23 +323,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.33,
-        "3yr": 10.05,
-        "5yr": 4.77,
-        "10yr": 6.89
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.64,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999007520",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -474,23 +343,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.49,
-        "3yr": 7.51,
-        "5yr": 2.96,
-        "10yr": 5.12
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.1,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999007512",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -502,23 +363,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.49,
-        "3yr": 4.98,
-        "5yr": 1.16,
-        "10yr": 3.25
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.63,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999007769",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -530,23 +383,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 47.76,
-        "3yr": 30.47,
-        "5yr": 13.72,
-        "10yr": 16.46
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 76.501,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0270814014",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -558,25 +403,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 10.11,
-        "3yr": 10.71,
-        "5yr": 3.1,
-        "10yr": 3.64
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 0.922,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999009757",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "6.56%",
-        "ex_dividend_date": "2026-12-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -588,23 +423,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.26,
-        "3yr": 12.8,
-        "5yr": 7.26,
-        "10yr": 11.06
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 457.4804,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0225283273",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -616,25 +443,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 11.38,
-        "3yr": 14.74,
-        "5yr": 7.76,
-        "10yr": 7.7
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 82.2192,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0955648018",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "7.41%",
-        "ex_dividend_date": "2026-12-16"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -646,25 +463,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 8.12,
-        "3yr": 11.72,
-        "5yr": 5.45,
-        "10yr": 6.06
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 73.8051,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU1130305938",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "7.51%",
-        "ex_dividend_date": "2026-12-16"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -676,23 +483,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 8.02,
-        "3yr": 15.57,
-        "5yr": 5.12,
-        "10yr": 7.83
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.792,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "SG9999006852",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -704,25 +503,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 8.63,
-        "3yr": 14.45,
-        "5yr": 2.88,
-        "10yr": 7.76
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.884,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999000327",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Quarterly",
-        "twelve_month_yield": "5.51%",
-        "ex_dividend_date": "2026-12-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -734,25 +523,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.1,
-        "3yr": 2.68,
-        "5yr": 0.56,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 81.82,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU2066015582",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "3.64%",
-        "ex_dividend_date": "2026-12-09"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -764,23 +543,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.58,
-        "3yr": 6.83,
-        "5yr": 0.01,
-        "10yr": 5.22
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 20.608,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-17",
-        "risk_rating": "3 - Balanced",
-        "isin": "IE00BYTNYN87",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -792,23 +563,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.82,
-        "3yr": 1.8,
-        "5yr": 0.34,
-        "10yr": 9.14
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 533.97,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "4 - Adventurous",
-        "isin": "LU0663513272",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -820,25 +583,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.09,
-        "3yr": 1.53,
-        "5yr": -1.75,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 79.025,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "IE00BM8DBS97",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Quarterly",
-        "twelve_month_yield": "3.55%",
-        "ex_dividend_date": "2026-09-30"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -850,25 +603,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.99,
-        "3yr": 1.69,
-        "5yr": -0.03,
-        "10yr": 1.89
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.7,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "IE00BRJFZM13",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "6.92%",
-        "ex_dividend_date": "2026-12-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -881,22 +624,14 @@
         "3mo": null,
         "6mo": null,
         "1yr": null,
-        "3yr": 8.73,
-        "5yr": 3.0,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 213.85,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU1623119135",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -908,25 +643,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.02,
-        "3yr": 8.02,
-        "5yr": 3.82,
-        "10yr": 4.83
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 124.63,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0815074496",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "5.99%",
-        "ex_dividend_date": "2026-12-08"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -938,25 +663,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.33,
-        "3yr": 5.55,
-        "5yr": 1.94,
-        "10yr": 3.63
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.62,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0912757837",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "6.10%",
-        "ex_dividend_date": "2026-12-08"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -968,23 +683,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -4.74,
-        "3yr": 0.72,
-        "5yr": 1.35,
-        "10yr": 4.78
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 41.56,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0210527015",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -996,23 +703,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -10.86,
-        "3yr": 11.16,
-        "5yr": -3.37,
-        "10yr": 7.53
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 50.73,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0210526801",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1024,25 +723,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.88,
-        "3yr": 9.32,
+        "1yr": null,
+        "3yr": null,
         "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 117.381,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU2561745709",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "3.38%",
-        "ex_dividend_date": "2026-11-25"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1054,23 +743,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.98,
-        "3yr": 16.26,
-        "5yr": 9.75,
-        "10yr": 7.65
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.4069,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999003644",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1082,22 +763,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.18,
-        "3yr": 4.18,
-        "5yr": 1.79,
-        "10yr": 2.52
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.3925,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1109,22 +783,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.14,
-        "3yr": 12.0,
-        "5yr": 7.02,
-        "10yr": 5.38
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.9951,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1136,22 +803,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.84,
-        "3yr": 2.05,
-        "5yr": 1.45,
-        "10yr": 1.47
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.1603,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1163,22 +823,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.8,
-        "3yr": 7.25,
-        "5yr": 5.32,
-        "10yr": 5.03
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.741,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1190,23 +843,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.9,
-        "3yr": 3.06,
-        "5yr": 0.67,
-        "10yr": 5.64
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.2184,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "SG9999003685",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1218,23 +863,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.21,
-        "3yr": 10.99,
-        "5yr": -2.41,
-        "10yr": 4.97
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.6756,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "SG9999003669",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1246,23 +883,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.99,
-        "3yr": 5.57,
-        "5yr": 1.67,
-        "10yr": 3.75
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 1.6974,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999003586",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1274,22 +903,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.4,
-        "3yr": 11.69,
-        "5yr": 4.25,
-        "10yr": 10.23
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.2782,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1301,23 +923,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.63,
-        "3yr": 11.87,
-        "5yr": 6.51,
-        "10yr": 9.94
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 3.8774,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999003610",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1329,23 +943,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.3,
-        "3yr": 10.0,
-        "5yr": 4.74,
-        "10yr": 6.85
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.8359,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999003602",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1357,23 +963,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.4,
-        "3yr": 7.4,
-        "5yr": 2.86,
-        "10yr": 5.0
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.0456,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "SG9999003594",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1385,22 +983,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 7.76,
-        "3yr": 15.1,
-        "5yr": 4.86,
-        "10yr": 7.57
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.3422,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1412,22 +1003,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 5.81,
-        "3yr": 9.67,
-        "5yr": 2.09,
-        "10yr": 5.18
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.2681,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1439,23 +1023,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.64,
-        "3yr": 1.96,
-        "5yr": 0.89,
-        "10yr": 1.49
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 11.559,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "1 - Very Cautious",
-        "isin": "LU1272399756",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1467,25 +1043,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.97,
-        "3yr": 15.2,
-        "5yr": 8.59,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 22.386,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU1674673691",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Annually",
-        "twelve_month_yield": "0.35%",
-        "ex_dividend_date": "2026-05-13"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1497,25 +1063,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.17,
-        "3yr": 14.74,
+        "1yr": null,
+        "3yr": null,
         "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.629,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU2584144385",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "2.76%",
-        "ex_dividend_date": "2026-11-25"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1527,23 +1083,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 9.83,
-        "3yr": 16.11,
-        "5yr": 5.95,
-        "10yr": 7.87
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 27.27,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0313355587",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1555,23 +1103,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 13.72,
-        "3yr": 6.98,
-        "5yr": 2.77,
-        "10yr": 9.4
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 64.8818,
-        "nav_currency": "EUR",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0690374615",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1583,23 +1123,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 13.03,
-        "3yr": 19.36,
-        "5yr": 7.56,
-        "10yr": 18.76
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 68.8,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0109392836",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1611,23 +1143,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.1,
-        "3yr": 2.65,
-        "5yr": 3.57,
-        "10yr": 7.06
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 23.46,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0536402901",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1639,25 +1163,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.77,
-        "3yr": 5.07,
-        "5yr": 2.45,
-        "10yr": 3.66
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 6.02,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0320765646",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "8.87%",
-        "ex_dividend_date": "2026-12-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1669,25 +1183,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -0.63,
-        "3yr": 1.66,
-        "5yr": -0.14,
-        "10yr": 1.4
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.59,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "2 - Cautious",
-        "isin": "LU0923116197",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "5.80%",
-        "ex_dividend_date": "2026-12-01"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1699,23 +1203,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.05,
-        "3yr": 14.33,
-        "5yr": 7.59,
-        "10yr": 8.39
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.79,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "4 - Adventurous",
-        "isin": "LU1363072403",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1727,25 +1223,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 0.3,
-        "3yr": 4.76,
-        "5yr": -2.43,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 73.395,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SGXZ58547654",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Semi-Annually",
-        "twelve_month_yield": "0.00%",
-        "ex_dividend_date": "2024-06-28"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1757,23 +1243,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 1.27,
-        "3yr": 6.72,
-        "5yr": 1.59,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 142.024,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SGXZ13719315",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1785,25 +1263,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 2.52,
-        "3yr": 7.34,
-        "5yr": 2.59,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 100.249,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SGXZ71589303",
-        "asset_class": "Allocation",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "6.13%",
-        "ex_dividend_date": "2026-11-30"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1815,23 +1283,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 15.87,
-        "3yr": 22.03,
-        "5yr": 9.22,
-        "10yr": 20.93
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 129.4,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0056508442",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1843,23 +1303,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -8.66,
-        "3yr": 9.93,
-        "5yr": 5.58,
-        "10yr": 9.95
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.28,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0330918003",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1871,23 +1323,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 10.33,
-        "3yr": 8.76,
-        "5yr": 4.57,
-        "10yr": 9.83
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 82.91,
-        "nav_currency": "USD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "4 - Adventurous",
-        "isin": "LU0122379950",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1899,23 +1343,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -14.38,
-        "3yr": 33.1,
-        "5yr": 16.4,
-        "10yr": 11.52
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 13.63,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0368265764",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1927,23 +1363,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 36.28,
-        "3yr": 12.27,
-        "5yr": 15.17,
-        "10yr": 5.31
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 9.24,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0368265418",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1955,23 +1383,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.49,
-        "3yr": 6.48,
-        "5yr": 2.08,
-        "10yr": 4.95
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 19.81,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU0308772762",
-        "asset_class": "Allocation",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -1983,23 +1403,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -2.2,
-        "3yr": 2.55,
-        "5yr": 1.22,
-        "10yr": 2.59
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 135.43,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "4 - Adventurous",
-        "isin": "LU0982017856",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2011,25 +1423,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -3.34,
-        "3yr": 2.22,
-        "5yr": 0.94,
-        "10yr": 2.52
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 8.67,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "IE00B91RQ825",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "6.84%",
-        "ex_dividend_date": "2026-11-25"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2041,25 +1443,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -4.75,
-        "3yr": 0.11,
-        "5yr": -2.49,
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 9.102,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "2 - Cautious",
-        "isin": "LU2585153823",
-        "asset_class": "Fixed Income",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Monthly",
-        "twelve_month_yield": "2.99%",
-        "ex_dividend_date": "2026-11-25"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2071,25 +1463,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": -1.76,
-        "3yr": 3.95,
-        "5yr": 3.62,
-        "10yr": 7.09
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 406.452,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "5 - Speculative",
-        "isin": "LU0066902890",
-        "asset_class": "Equity",
-        "share_class_type": "Distributing",
-        "dividend_type": "Distributing",
-        "distribution_frequency": "Annually",
-        "twelve_month_yield": "0.00%",
-        "ex_dividend_date": "2008-07-15"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2101,23 +1483,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 4.79,
-        "3yr": 15.25,
-        "5yr": 4.57,
-        "10yr": 5.25
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 2.9166,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999003701",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2129,23 +1503,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 6.53,
-        "3yr": 21.92,
-        "5yr": 13.82,
-        "10yr": 6.93
+        "1yr": null,
+        "3yr": null,
+        "5yr": null,
+        "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 7.8264,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-22",
-        "risk_rating": "3 - Balanced",
-        "isin": "SG9999003693",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     },
     {
@@ -2157,23 +1523,15 @@
       "returns": {
         "3mo": null,
         "6mo": null,
-        "1yr": 3.96,
+        "1yr": null,
         "3yr": null,
         "5yr": null,
         "10yr": null
       },
-      "ok": true,
+      "ok": false,
       "source": "ilp_center",
       "extra": {
-        "nav": 107.28,
-        "nav_currency": "SGD",
-        "nav_as_of": "2026-12-23",
-        "risk_rating": "3 - Balanced",
-        "isin": "LU3154198322",
-        "asset_class": "Equity",
-        "share_class_type": "Accumulating",
-        "dividend_type": "Accumulating",
-        "distribution_frequency": "N"
+        "error": "page did not render / returns block not found"
       }
     }
   ]
